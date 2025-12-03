@@ -1,0 +1,16 @@
+{
+  "input_cols": [
+    "meantemp",
+    "humidity",
+    "wind_speed",
+    "meanpressure"
+  ],
+  "target_cols": [
+    "meantemp",
+    "humidity",
+    "wind_speed",
+    "meanpressure"
+  ],
+  "lookback": 8,
+  "horizon": 1
+}
