@@ -1,0 +1,7 @@
+### Ignored directories ###
+containers/CH1ORB-L-LLRI-0-NPO-COMPLETE-V1.0
+
+# Nested .git directories (submodules/cloned repos)
+Event_camera/obstacle_avoidance/static_cam_mov_obst/openeb/.git
+
+# Large files are now tracked via Git LFS (see .gitattributes)
