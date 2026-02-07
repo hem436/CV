@@ -1,14 +1,36 @@
-### Ignored directories ###
+### Already ignored directories ###
 containers/CH1ORB-L-LLRI-0-NPO-COMPLETE-V1.0
+
+### Large files (>50MB) - not committable to GitHub ###
+# Data logs
+Event_camera/EventCameraSafety/visual-fault-button-main/fault_button/location2/exp01/data/data.log
+Event_camera/EventCameraSafety/visual-fault-button-main/fault_button/location3/s1_v1/data/data.log
+
+# VisionSim assets
+VisionSim/visionsim-assets/assets/quickstart/lego-dvs125fps/events.txt
+VisionSim/visionsim-assets/assets/lego.blend
+
+# Large PDFs
+Event_camera/book-Computer Vision for Autonomous Vehicles.pdf
+autonav_perseverence.pdf
+
+# Archives / tarballs
+containers/spice_ephemeris_jpl/cspice.tar
+Event_camera/obstacle_avoidance/static_cam_mov_obst/openeb/metavision_open_4.6.0.tar
 
 # Nested .git directories (submodules/cloned repos)
 Event_camera/obstacle_avoidance/static_cam_mov_obst/openeb/.git
 
-### Files too large for LFS free tier (>100MB) ###
-Event_camera/EventCameraSafety/visual-fault-button-main/fault_button/location2/exp01/data/data.log
-Event_camera/EventCameraSafety/visual-fault-button-main/fault_button/location3/s1_v1/data/data.log
-VisionSim/visionsim-assets/assets/quickstart/lego-dvs125fps/events.txt
-Event_camera/book-Computer Vision for Autonomous Vehicles.pdf
-containers/spice_ephemeris_jpl/cspice.tar
-
-# Files <100MB are tracked via Git LFS (see .gitattributes)
+### General large file patterns ###
+*.tar.gz
+*.tgz
+*.zip
+*.tar
+*.rar
+*.7z
+*.iso
+*.dmg
+*.bag
+*.log
+*.blend
+*.blend1
